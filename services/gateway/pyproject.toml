@@ -1,7 +1,7 @@
 [project]
 name = "gateway"
 version = "0.1.0"
-description = "Add your description here"
+description = "CrediBot gateway: recebe webhooks do WhatsApp simulado"
 readme = "README.md"
 authors = [
     { name = "Michel John", email = "michel.john@hotmail.com" }
@@ -25,3 +25,6 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.2.0",
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
