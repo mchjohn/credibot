@@ -1,0 +1,24 @@
+# Arquivos que NÃO são enviados ao Docker no "contexto de build".
+# Menos arquivos = build mais rápida e sem vazar coisas locais para a imagem.
+
+# Ambiente virtual local: a imagem cria o seu próprio com `uv sync`.
+.venv/
+
+# Caches do Python, pytest e ruff.
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Testes não vão para a imagem de produção.
+tests/
+
+# Segredos nunca entram na imagem.
+.env
+.env.*
+
+# Arquivos do Git e do próprio Docker.
+.git
+.gitignore
+Dockerfile
+.dockerignore
